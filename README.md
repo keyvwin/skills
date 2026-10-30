@@ -24,7 +24,7 @@ You need an [Apify account](https://apify.com) and either `apify login` or an `A
 
 | Skill | What it does |
 |-------|--------------|
-| [apify-b2b-contact-enrichment](skills/apify-b2b-contact-enrichment/SKILL.md) | Routes an enrichment or prospecting request to one Actor per conversion: LinkedIn URL → email, phone or full profile; email → person, employer or LinkedIn URL; company domain → decision makers or employees; filters → people; CSV → enriched rows. States the cost before the run and reports found / not found with reasons. |
+| [apify-b2b-contact-enrichment](skills/apify-b2b-contact-enrichment/SKILL.md) | Routes an enrichment or prospecting request to one Actor per conversion: LinkedIn URL → email, phone or full profile; email → person, employer or LinkedIn URL; company domain → decision makers or employees; filters → people or leads with phones; Sales Navigator URL → people; role → companies hiring now; CSV → enriched rows. States the cost before the run and reports found / not found with reasons. |
 | [apify-icp-people-list](skills/apify-icp-people-list/SKILL.md) | Turns a description of an audience (title, seniority, country, industry, employer size, former employer) into a sized segment and a list: free count and market breakdown first, people rows second, leads with an email last. |
 | [apify-new-hires-signal](skills/apify-new-hires-signal/SKILL.md) | Who recently joined named companies and where they came from: new title, start month, previous employer and title, LinkedIn URL. A job-change signal for an account list, by company domain. |
 | [apify-company-email-format](skills/apify-company-email-format/SKILL.md) | The work email convention of a company (first.last@, flast@ …) derived from addresses on record for its staff, with confirmations and agreement; the step before guessing an address from a name. |
@@ -40,10 +40,16 @@ You need an [Apify account](https://apify.com) and either `apify login` or an `A
 - "Who joined these 40 target accounts since April, and which of them came from one of our customers?"
 - "What email format does n26.com use? Check all 300 domains on my list."
 - "Find 50 companies like each of our 10 best customers, then the founders and VPs of Sales at them."
+- "Which companies in Germany are hiring SDRs right now? Add their heads of sales."
+- "Here is my Sales Navigator search URL. Give me those people with emails."
 
 ## How it is priced
 
-Every Actor is pay per result: you pay for a row that carries what you asked for, and a miss is free. Per 1,000 results on 2026-10-04: a people-search row $0.95, a lead with an email $1, a company or roster row $1.50, a full profile $3.20, an email $8, a phone $12. The Pricing tab of each Actor is the authority. Found the same data cheaper elsewhere on Apify? Open an issue on the Actor and we will match the price.
+Every Actor is pay per result: you pay for a row that carries what you asked for, and a miss is free. Per 1,000 results on 2026-10-30 (Free-plan prices; several Actors are cheaper on paid plans): a people-search row $0.95, a job posting $0.80, a lead with an email $3, a company or roster row $1.50, a full profile $3.20, an email $8, a verified mobile $12. The Pricing tab of each Actor is the authority. Found the same data cheaper elsewhere on Apify? Open an issue on the Actor and we will match the price.
+
+### Free Apify plan
+
+On the Free Apify plan each Actor gives an account 500 rows a month (found rows and misses alike) and up to 100 rows per run; `people-database-search`, `b2b-leads-finder`, `b2b-leads-with-phones` and `sales-navigator-search` return up to 25 rows per run when started through the API, which includes an agent, the MCP server and n8n. Counts and previews stay free. Any paid Apify plan lifts these limits.
 
 ## Use without a skill
 
