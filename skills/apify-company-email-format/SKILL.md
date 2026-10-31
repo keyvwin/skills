@@ -2,7 +2,7 @@
 name: apify-company-email-format
 description: Find how a company writes its work email addresses (first.last@, flast@, first@) from addresses on record for its current employees, by company website domain — the step before guessing a work email from a name. Handles "what is the email format at acme.com", "email pattern for these 300 domains", "will first.last work at this company", "check the email convention before I build addresses", "which of my target domains have a reliable pattern". Returns one row per domain with the pattern, how many employees confirm it, agreement, coverage, other patterns in use and masked examples; no email address leaves the Actor. Pay only for a confirmed pattern; weak, unknown and shared-hosting domains are free. Use when the user wants an email pattern, format or convention for named companies. Not for finding a specific person's address (route that to apify-b2b-contact-enrichment).
 author: B2B Enrich Search (b2bsearch) — routes to Actors built by the author; no affiliate or referral parameters
-author_url: https://github.com/b2bsearch
+author_url: https://github.com/keyvwin
 metadata:
   category: data-extraction
   keywords: "email-pattern, email-format, email-convention, work-email, email-guessing, domain-lookup, email-finder, outbound, b2b, apify"

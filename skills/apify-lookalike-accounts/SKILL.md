@@ -2,7 +2,7 @@
 name: apify-lookalike-accounts
 description: Expand a few known companies into a list of similar companies and, when asked, the decision makers at them — from a database of 115M company records and 800M+ professional profiles, no scraping. Handles "find companies like acme.com", "companies similar to my 10 best customers", "lookalike accounts for this seed list", "build an ICP list from these examples", "who are the competitors of linear.app by size and country", "expand these closed-won deals into their peers and get the VPs". Returns one row per lookalike with name, domain, LinkedIn page, industry, headcount, HQ, founding year and funding, and the explicit criteria it matched on; optionally chains decision makers per domain. Pay per company delivered; the seed, duplicates and unresolved seeds are free. Use when the user starts from example companies rather than from filters. Not for filter-based company search (that is apify-b2b-contact-enrichment, company-database-search).
 author: B2B Enrich Search (b2bsearch) — routes to Actors built by the author; no affiliate or referral parameters
-author_url: https://github.com/b2bsearch
+author_url: https://github.com/keyvwin
 metadata:
   category: data-extraction
   keywords: "lookalike-companies, similar-companies, icp-building, account-expansion, competitor-finder, target-accounts, decision-makers, abm, b2b, apify"

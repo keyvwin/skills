@@ -2,7 +2,7 @@
 name: apify-b2b-contact-enrichment
 description: Enrich B2B contacts and build prospect lists from a database of 800M+ professional profiles and 115M companies, without scraping or cookies. Routes "find the email for these LinkedIn profiles", "get phone numbers for this LinkedIn list", "who is behind this email address", "reverse email lookup", "turn personal emails into employer and job title", "find decision makers at these company domains", "list the employees of acme.com", "find people by job title, seniority and country", "enrich this CSV of emails or LinkedIn URLs", "find the LinkedIn profile for this GitHub, X or Facebook handle" and "find a work email from a name and a company domain" to one Actor per conversion. Every Actor is pay per result with free misses, answers in seconds and returns one row per input with a status. Use when the user asks for contact enrichment, lead enrichment, email or phone lookup, people search, company employees or decision makers. Also finds job postings and companies hiring now. No live pages, posts or comments.
 author: B2B Enrich Search (b2bsearch) — routes to Actors built by the author; no affiliate or referral parameters
-author_url: https://github.com/b2bsearch
+author_url: https://github.com/keyvwin
 metadata:
   category: data-extraction
   keywords: "contact-enrichment, lead-enrichment, linkedin-email, linkedin-phone, reverse-email-lookup, email-to-linkedin, email-to-company, decision-makers, company-employees, people-search, b2b-leads, leads-finder, apollo-alternative, work-email, phone-finder, prospecting, apify"

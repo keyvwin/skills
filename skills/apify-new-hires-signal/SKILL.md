@@ -2,7 +2,7 @@
 name: apify-new-hires-signal
 description: Find who recently joined a company and where they came from, by company website domain, from a database of professional profiles with position dates — no LinkedIn login, no scraping. Handles "who joined acme.com in the last 6 months", "new hires at these 50 accounts", "new VP or director at my target accounts", "which of our customers' people moved to a prospect", "job change signal for my account list", "track recent joiners weekly". Returns one row per new hire with the new title, start month, seniority, LinkedIn URL and the previous employer and title. Pay per new hire delivered; companies with nobody new are free. Use when the user wants hiring or job-change signals for named companies. Not for "who left a company" (that is apify-b2b-contact-enrichment, former-employees-finder) and not for job postings.
 author: B2B Enrich Search (b2bsearch) — routes to Actors built by the author; no affiliate or referral parameters
-author_url: https://github.com/b2bsearch
+author_url: https://github.com/keyvwin
 metadata:
   category: data-extraction
   keywords: "new-hires, recent-joiners, job-change-signal, hiring-signal, account-monitoring, sales-trigger, previous-employer, champion-tracking, b2b, apify"

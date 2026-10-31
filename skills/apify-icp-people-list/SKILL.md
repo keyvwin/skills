@@ -2,7 +2,7 @@
 name: apify-icp-people-list
 description: Build a list of people that matches an ideal customer profile — job title, seniority, country, employer industry and size, former employer — from a database of 800M+ professional profiles, with a free count before the first paid row and an email on every row when the list is for outreach. Handles "500 VP Sales at UK fintechs", "heads of marketing at US SaaS companies with 50–200 people", "CTOs in Germany who used to work at Google", "how many people match this profile", "build a lead list with emails for my sequence", "Sales Navigator alternative", "Apollo alternative". Sizes the segment first (count, market breakdown), then delivers rows, then leads with an email; states the cost before each paid step. Use when the user describes an audience rather than naming companies or people. Not for enriching a list the user already has (apify-b2b-contact-enrichment) and not for live LinkedIn pages.
 author: B2B Enrich Search (b2bsearch) — routes to Actors built by the author; no affiliate or referral parameters
-author_url: https://github.com/b2bsearch
+author_url: https://github.com/keyvwin
 metadata:
   category: data-extraction
   keywords: "icp, people-search, lead-list, b2b-leads, sales-navigator-alternative, apollo-alternative, prospecting, job-title-search, outbound, apify"
