@@ -1,19 +1,18 @@
 # B2B Enrich Search — agent skills
 
-Skills that teach an AI coding agent (Claude Code, Cursor, Codex, Gemini CLI and others) to enrich B2B contacts and build prospect lists with the [`b2bsearch` Actors on Apify](https://apify.com/b2bsearch): a database of 800M+ professional profiles and 115M companies, read without scraping or cookies.
 
 The skills follow the [agentskills.io](https://agentskills.io/specification) standard, the same one [apify/agent-skills](https://github.com/apify/agent-skills) and [apify/awesome-skills](https://github.com/apify/awesome-skills) use.
 
 ## Install
 
 ```bash
-npx skills add b2bsearch/skills
+npx skills add keyvwin/skills
 ```
 
 In Claude Code:
 
 ```
-/plugin marketplace add b2bsearch/skills
+/plugin marketplace add keyvwin/skills
 /plugin install apify-b2b-contact-enrichment@b2bsearch-skills
 /plugin install apify-new-hires-signal@b2bsearch-skills
 ```
@@ -67,7 +66,7 @@ The skills in this repository route to Actors built by the same author. No affil
 
 ## Feedback
 
-Open an [issue](https://github.com/b2bsearch/skills/issues) here, or on the Issues tab of the Actor on Apify.
+Open an [issue](https://github.com/keyvwin/skills/issues) here, or on the Issues tab of the Actor on Apify.
 
 ## License
 
