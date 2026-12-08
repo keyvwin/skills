@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Agent skills for B2B contact enrichment and people search with the b2bsearch Actors on Apify",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {
@@ -20,7 +20,6 @@
         "linkedin-phone",
         "reverse-email-lookup",
         "email-to-linkedin",
-        "email-to-company",
         "decision-makers",
         "company-employees",
         "people-search",
@@ -34,7 +33,7 @@
         "sales-navigator"
       ],
       "category": "data-extraction",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "apify-new-hires-signal",
@@ -54,13 +53,13 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "apify-company-email-format",
       "source": "./skills/apify-company-email-format",
       "skills": "./",
-      "description": "Find how a company writes its work email addresses (first.last@, flast@, first@) from addresses on record for its current employees, by company website domain — the step before guessing a work email from a name. Handles \"what is the email format at acme.com\", \"email pattern for these 300 domains\", \"will first.last work at this company\", \"check the email convention before I build addresses\", \"which of my target domains have a reliable pattern\". Returns one row per domain with the pattern, how many employees confirm it, agreement, coverage, other patterns in use and masked examples; no email address leaves the Actor. Pay only for a confirmed pattern; weak, unknown and shared-hosting domains are free. Use when the user wants an email pattern, format or convention for named companies. Not for finding a specific person's address (route that to apify-b2b-contact-enrichment).",
+      "description": "Find how a company writes its work email addresses (first.last@, flast@, first@) from the addresses on record for its people, by company website domain — the step before guessing a work email from a name. Handles \"what is the email format at acme.com\", \"email pattern for these 300 domains\", \"will first.last work at this company\", \"check the email convention before I build addresses\", \"which of my target domains have a reliable pattern\". Reads the work addresses on record for the founders, C-level, VPs and directors of each domain, works the pattern out from name against address, and reports it with how many addresses confirm it; for a named person it returns ranked address candidates with an optional deliverability check. Pay per person delivered; domains with nobody on record are free. Use when the user wants an email pattern, format or convention for named companies. Not for finding a specific person's address from a profile URL (route that to apify-b2b-contact-enrichment).",
       "keywords": [
         "email-pattern",
         "email-format",
@@ -74,7 +73,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "apify-lookalike-accounts",
@@ -94,7 +93,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "apify-icp-people-list",
@@ -114,7 +113,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }

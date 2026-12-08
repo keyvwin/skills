@@ -1,9 +1,11 @@
 # B2B Enrich Search — agent skills
 
 
-The skills follow the [agentskills.io](https://agentskills.io/specification) standard, the same one [apify/agent-skills](https://github.com/apify/agent-skills) and [apify/awesome-skills](https://github.com/apify/awesome-skills) use.
+The skills follow the [agentskills.io](https://agentskills.io/specification) standard, the same one [apify/agent-skills](https://github.com/apify/agent-skills) and [apify/awesome-skills](https://github.com/apify/awesome-skills) use
 
 ## Install
+
+For other agents (Codex, Cursor, Gemini CLI and any agent that reads agentskills.io skills):
 
 ```bash
 npx skills add keyvwin/skills
@@ -17,7 +19,7 @@ In Claude Code:
 /plugin install apify-new-hires-signal@b2bsearch-skills
 ```
 
-You need an [Apify account](https://apify.com) and either `apify login` or an `APIFY_TOKEN` in the environment. New Apify accounts come with free monthly credit.
+You need an [Apify account](https://apify.com) and either `apify login` or an `APIFY_TOKEN` in the environment. New Apify accounts come with free monthly credit
 
 ## Skills
 
@@ -26,7 +28,7 @@ You need an [Apify account](https://apify.com) and either `apify login` or an `A
 | [apify-b2b-contact-enrichment](skills/apify-b2b-contact-enrichment/SKILL.md) | Routes an enrichment or prospecting request to one Actor per conversion: LinkedIn URL → email, phone or full profile; email → person, employer or LinkedIn URL; company domain → decision makers or employees; filters → people or leads with phones; Sales Navigator URL → people; role → companies hiring now; CSV → enriched rows. States the cost before the run and reports found / not found with reasons. |
 | [apify-icp-people-list](skills/apify-icp-people-list/SKILL.md) | Turns a description of an audience (title, seniority, country, industry, employer size, former employer) into a sized segment and a list: free count and market breakdown first, people rows second, leads with an email last. |
 | [apify-new-hires-signal](skills/apify-new-hires-signal/SKILL.md) | Who recently joined named companies and where they came from: new title, start month, previous employer and title, LinkedIn URL. A job-change signal for an account list, by company domain. |
-| [apify-company-email-format](skills/apify-company-email-format/SKILL.md) | The work email convention of a company (first.last@, flast@ …) derived from addresses on record for its staff, with confirmations and agreement; the step before guessing an address from a name. |
+| [apify-company-email-format](skills/apify-company-email-format/SKILL.md) | The work email convention of a company (first.last@, flast@ …) worked out from the work addresses on record for its leaders, with how many addresses confirm it; for a named person, ranked address candidates with an optional deliverability check. The step before guessing an address from a name. |
 | [apify-lookalike-accounts](skills/apify-lookalike-accounts/SKILL.md) | From a few example companies to similar companies (industry, country, size, with explicit `matchedOn`) and, when asked, the decision makers at each. |
 
 ## What you can ask
@@ -44,11 +46,11 @@ You need an [Apify account](https://apify.com) and either `apify login` or an `A
 
 ## How it is priced
 
-Every Actor is pay per result: you pay for a row that carries what you asked for, and a miss is free. Per 1,000 results on 2026-10-30 (Free-plan prices; several Actors are cheaper on paid plans): a people-search row $0.95, a job posting $0.80, a lead with an email $3, a company or roster row $1.50, a full profile $3.20, an email $8, a verified mobile $12. The Pricing tab of each Actor is the authority. Found the same data cheaper elsewhere on Apify? Open an issue on the Actor and we will match the price.
+Every Actor is pay per result: you pay for a row that carries what you asked for, and a miss is free. Per 1,000 results on 2026-12-09, on the Free and Starter plans (Scale and Business and up pay less): a people-search row $2, a job posting $1.60, a company row $2, a roster row $2.25, a full profile $3.20, an email found from a profile URL $10, a work email from a name $8, a verified mobile $18. A lead with an email is $3 on the Free Apify plan, $2.50 on Starter, $2 on Scale, $1.50 on Business and up. A decision maker is $3.20, plus $4.80 on Free and Starter, $4.30 on Scale, $3.80 on Business and up when delivered with an email. Every run adds $0.0002. The Pricing tab of each Actor is the authority. Found the same data cheaper elsewhere on Apify? Open an issue on the Actor and we will match the price
 
 ### Free Apify plan
 
-On the Free Apify plan each Actor gives an account 500 rows a month (found rows and misses alike) and up to 100 rows per run; `people-database-search`, `b2b-leads-finder`, `b2b-leads-with-phones` and `sales-navigator-search` return up to 25 rows per run when started through the API, which includes an agent, the MCP server and n8n. Counts and previews stay free. Any paid Apify plan lifts these limits.
+On the Free Apify plan each Actor gives an account 500 rows a month (found rows and misses alike) and up to 100 rows per run; `people-database-search`, `b2b-leads-finder`, `b2b-leads-with-phones` and `sales-navigator-search` return up to 25 rows per run when started through the API, which includes an agent, the MCP server and n8n. Counts and previews stay free. Any paid Apify plan lifts these limits
 
 ## Use without a skill
 
@@ -58,15 +60,15 @@ Every Actor is also a tool on the Apify MCP server:
 https://mcp.apify.com?tools=b2bsearch/people-database-search,b2bsearch/profile-lookup,b2bsearch/linkedin-email-finder
 ```
 
-The full list with inputs, outputs and prices is in the [Actor index](skills/apify-b2b-contact-enrichment/references/actor-index.md).
+The full list with inputs, outputs and prices is in the [Actor index](skills/apify-b2b-contact-enrichment/references/actor-index.md)
 
 ## Disclosure
 
-The skills in this repository route to Actors built by the same author. No affiliate or referral parameters are used.
+The skills in this repository route to Actors built by the same author. No affiliate or referral parameters are used
 
 ## Feedback
 
-Open an [issue](https://github.com/keyvwin/skills/issues) here, or on the Issues tab of the Actor on Apify.
+Open an [issue](https://github.com/keyvwin/skills/issues) here, or on the Issues tab of the Actor on Apify
 
 ## License
 
