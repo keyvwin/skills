@@ -88,3 +88,14 @@ Report per seed: how many lookalikes, the country and size band they fell in, an
 - **Too few lookalikes** → turn `sameSize` off, or widen with `countries`; small-industry seeds have small peer sets
 - **The same company appears under two seeds** → expected when seeds are alike; dedupe by `companyId` before passing domains on, and tell the user both deliveries were paid
 - **The user wants "similar" by product, not by industry/size/country** → this Actor matches on the three card facts only; say so rather than promise semantic similarity
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [Lookalike Company Finder](https://apify.com/b2bsearch/lookalike-company-finder)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [LinkedIn Company Search Scraper](https://apify.com/b2bsearch/company-database-search)
+- [Company Enrichment by Domain](https://apify.com/b2bsearch/domain-to-company)
+- [Work Email Finder by Name & Domain](https://apify.com/b2bsearch/work-email-finder)
+- [LinkedIn Email Finder](https://apify.com/b2bsearch/linkedin-email-finder)
+<!-- actor-links:end -->

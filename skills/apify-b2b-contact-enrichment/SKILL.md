@@ -179,3 +179,20 @@ When an agent reaches the Actors through the Apify MCP server, `b2b-leads-finder
 - **A search returns fewer rows than `maxResults`** → the segment is smaller than the cap, or `mustHave` skipped people; the note row in the dataset says how many were skipped
 - **The run stopped at the user's maximum charge limit** → the rows already delivered are the only ones charged. Raise the limit in the run options, or split the list
 - For cost guardrails and data limits see [references/gotchas.md](references/gotchas.md)
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [LinkedIn Jobs Database API](https://apify.com/b2bsearch/linkedin-job-search-api)
+- [Work Email Finder by Name & Domain](https://apify.com/b2bsearch/work-email-finder)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn Email Finder](https://apify.com/b2bsearch/linkedin-email-finder)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+- [LinkedIn Profile Scraper](https://apify.com/b2bsearch/profile-lookup)
+- [Reverse Email Lookup](https://apify.com/b2bsearch/reverse-email-lookup)
+- [Email to LinkedIn Profile Finder](https://apify.com/b2bsearch/email-to-linkedin)
+- [Email to Phone Number Finder](https://apify.com/b2bsearch/email-to-phone)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [LinkedIn Company Employees Scraper](https://apify.com/b2bsearch/company-employees)
+<!-- actor-links:end -->

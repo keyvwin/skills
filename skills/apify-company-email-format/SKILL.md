@@ -107,3 +107,11 @@ Report confirmed / weak / empty counts, the dataset link and the cost. Treat eve
 - **Two shapes with many confirmations each** → two conventions in use; report both with their counts
 - **A brand domain resolves to the parent company** → expected. Use the subsidiary's own domain if it has one
 - **The user wants the real address of one person** → `work-email-finder` for a name and a domain, `linkedin-email-finder` for a profile URL ($10 per 1,000 found on Free and Starter, $9 on Scale, $8 on Business and up)
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [Work Email Finder by Name & Domain](https://apify.com/b2bsearch/work-email-finder)
+- [LinkedIn Email Finder](https://apify.com/b2bsearch/linkedin-email-finder)
+<!-- actor-links:end -->

@@ -102,3 +102,11 @@ Report hires found per domain, how many have a previous employer, what was free 
 - **The run stops early** → `maxResults` or the run's maximum charge was hit; rows already delivered are the only ones charged. Raise the cap or split the list
 - **A hire from last month is missing** → the profile has not shown the new position yet. Run again later
 - **Too many `other` seniority rows** → set `seniority` or `jobTitles`; the default returns every new hire
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [LinkedIn New Hires & Job Change Monitor](https://apify.com/b2bsearch/new-hires-finder)
+- [Former Employees Finder](https://apify.com/b2bsearch/former-employees-finder)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+<!-- actor-links:end -->

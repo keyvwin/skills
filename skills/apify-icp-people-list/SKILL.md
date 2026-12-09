@@ -90,3 +90,13 @@ Report: segment size from the count, rows delivered against the cap, share with 
 - **`input_problem`** → a keyword shorter than 3 characters or an unknown country code; `_error` names the field. Nothing charged
 - **Fewer leads than `maxResults`** → the segment has fewer people with an email of the requested type; switch `emailType` to `any` or widen the filters
 - **The user asks for phones** → `b2bsearch/linkedin-to-phone` on the `linkedinUrl` column, US-centric, about 1 in 4 US profiles; price $18 per 1,000 found on the Free and Starter plans ($16 on Scale, $14 on Business and up), stated separately; or add `includePhones` on the leads run
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn Company Employees Scraper](https://apify.com/b2bsearch/company-employees)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+<!-- actor-links:end -->

@@ -66,6 +66,14 @@ The full list with inputs, outputs and prices is in the [Actor index](skills/api
 
 The skills in this repository route to Actors built by the same author. No affiliate or referral parameters are used
 
+<!-- actor-links:start -->
+## Apify Actors used here
+
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [LinkedIn Profile Scraper](https://apify.com/b2bsearch/profile-lookup)
+- [LinkedIn Email Finder](https://apify.com/b2bsearch/linkedin-email-finder)
+<!-- actor-links:end -->
+
 ## Feedback
 
 Open an [issue](https://github.com/keyvwin/skills/issues) here, or on the Issues tab of the Actor on Apify
