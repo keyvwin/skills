@@ -19,7 +19,7 @@ In Claude Code:
 /plugin install apify-new-hires-signal@b2bsearch-skills
 ```
 
-You need an [Apify account](https://apify.com) and either `apify login` or an `APIFY_TOKEN` in the environment. New Apify accounts come with free monthly credit
+You need an [Apify account](https://apify.com/b2bsearch) and either `apify login` or an `APIFY_TOKEN` in the environment. New Apify accounts come with free monthly credit
 
 ## Skills
 

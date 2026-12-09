@@ -25,7 +25,7 @@ Out of scope: a list the user already has (LinkedIn URLs, emails, names → `api
 
 ## Prerequisites
 
-- Apify account ([sign up](https://apify.com)) and either `apify login` or an `APIFY_TOKEN` in the environment
+- Apify account ([sign up](https://apify.com/b2bsearch)) and either `apify login` or an `APIFY_TOKEN` in the environment
 - Never paste a token into a URL or a file inside this skill
 
 ## Workflow
