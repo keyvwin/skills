@@ -64,7 +64,7 @@ Two paid shapes; pick by what the user will do with the list
 | People to research, score or route (no email needed) | same filters, `"mode": "people"`, `maxResults` | $2 on Free and Starter, $1.80 on Scale, $1.40 on Business and up per row |
 | The same people with their career record | add `"profileDetail": "profile"` | $6 on Free and Starter, $5.10 on Scale, $3.90 on Business and up per row |
 | The same people with emails, phones and social links | add `"profileDetail": "contacts"` | $10.50 on Free and Starter, $9.15 on Scale, $7.50 on Business and up per row |
-| An outreach list: one row per person with an email | `b2bsearch/b2b-leads-finder` with `jobTitles`, `seniority`, `countries`, `industries`, `companySizeMin` / `Max`, `emailType` (`work`, `personal`, `any`), `maxResults` | $3 on the Free Apify plan, $2.50 on Starter, $2 on Scale, $1.50 on Business and up per lead; a mobile number, when asked for with `includePhones` (off by default) and found, adds $5 / $4 / $3.50 / $3; people without an email are skipped free |
+| An outreach list: one row per person with an email | `b2bsearch/b2b-leads-finder` with `jobTitles`, `seniority`, `countries`, `industries`, `companySizeMin` / `Max`, `emailType` (`work`, `personal`, `any`), `maxResults` | $3 on the Free Apify plan, $2.50 on Starter, $2 on Scale, $1.50 on Business and up per lead; a mobile number, when asked for with `includePhones` (off by default) and found, adds $5 / $4 / $3.50 / $3; social links (`includeSocialLinks`, on unless turned off) are free until 25 Dec 2026, then $1.50 / $1.25 / $1 / $0.75 per 1,000 leads that have one; people without an email are skipped free |
 
 State the ceiling (`maxResults × price`, plus $0.0002 for the start) in one sentence and confirm above $5. Then run, for example:
 
@@ -72,7 +72,9 @@ State the ceiling (`maxResults × price`, plus $0.0002 for the start) in one sen
       -i '{"countries":["gb"],"jobTitles":["vp sales","head of sales"],"industries":["Financial Services"],"companySizeMin":50,"companySizeMax":500,"emailType":"work","maxResults":500}' \
       --json --user-agent b2bsearch-skills/apify-icp-people-list 2>/dev/null
 
-Through an MCP agent, `b2b-leads-finder` also has a dedicated request tool that answers in one response with no run and no dataset; it is capped at 25 leads (a larger `maxResults` is lowered to 25 without an error, so say so). Use `call-actor` for more than 25 leads and for a rerun with `excludeDatasets`
+Before paying for leads, `previewOnly: true` on `b2b-leads-finder` returns one row with the number of people the filters match and charges nothing. Leads are the ones among them with an email, so expect fewer leads than that count
+
+Through an MCP agent, `b2b-leads-finder` also has a dedicated request tool that answers in one response with no run and no dataset; it is capped at 25 leads (a larger `maxResults` is lowered to 25 without an error, so say so). Its `summary` gives `costUsd`; when `hasMore` is true, `summary.next` holds the `excludePersonIds` for the next page, so nobody is bought twice. The same request sent again within ten minutes gets the first answer and no second charge. `maxTotalChargeUsd` in a request body is refused, since it caps a run. Use `call-actor` for more than 25 leads and for a rerun with `excludeDatasets`
 
 Fetch rows with `apify datasets get-items DATASET_ID --format json --user-agent b2bsearch-skills/apify-icp-people-list 2>/dev/null`. Page the dataset rather than rerunning
 
