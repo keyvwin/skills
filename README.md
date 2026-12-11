@@ -67,6 +67,14 @@ The full list with inputs, outputs and prices is in the [Actor index](skills/api
 The skills in this repository route to Actors built by the same author. No affiliate or referral parameters are used
 
 <!-- actor-links:start -->
+## Data sources, legal basis and removal
+
+**Sources.** Rows come from a licensed company and professional-profile database built from public professional profiles, public company pages, company websites, public job posts and public funding announcements. Email addresses are built from the company's own email format and our address records, and work emails can be checked against the company's mail server; phone numbers come from our address records
+
+**Legal basis.** Business contact data is processed on the basis of legitimate interests (GDPR and UK GDPR Article 6(1)(f)) for business-to-business contact about a person's role. You need your own lawful basis for what you do with the results, and you must honour every opt-out you receive
+
+**Removal.** To have a person's data removed, open an issue on any [b2bsearch Actor](https://apify.com/b2bsearch) with only the profile link or the work email, or write to support@sputnik.io. The record is removed from every b2bsearch listing
+
 ## Apify Actors used here
 
 - [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
