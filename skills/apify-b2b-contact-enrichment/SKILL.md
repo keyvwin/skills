@@ -1,11 +1,11 @@
 ---
 name: apify-b2b-contact-enrichment
-description: Enrich B2B contacts and build prospect lists from a database of 800M+ professional profiles and 115M companies, without scraping or cookies. Routes "find the email for these LinkedIn profiles", "get phone numbers for this LinkedIn list", "who is behind this email address", "reverse email lookup", "turn personal emails into employer and job title", "find decision makers at these company domains", "list the employees of acme.com", "find people by job title, seniority and country", "enrich this CSV of emails or LinkedIn URLs", "find the LinkedIn profile for this GitHub, X or Facebook handle" and "find a work email from a name and a company domain" to one Actor per conversion. Every Actor is pay per result with free misses, answers in seconds and returns one row per input with a status. Use when the user asks for contact enrichment, lead enrichment, email or phone lookup, people search, company employees or decision makers. Also finds job postings and companies hiring now. No live pages, posts or comments
+description: Contact enrichment, lead enrichment and CRM enrichment (HubSpot, Salesforce, Pipedrive, Attio exports) from a database of 800M+ professional profiles and 115M companies, without scraping or cookies. Routes "find the email for these LinkedIn profiles", "get phone numbers for this LinkedIn list", "reverse email lookup", "who is behind this email", "turn personal emails into employer and job title", "find decision makers at these company domains", "list the employees of acme.com", "enrich this CSV of emails or LinkedIn URLs", "find duplicate contacts in this export", "LinkedIn profile for this GitHub, X or Facebook handle" and "work email from a name and a company domain" to one Actor per conversion. Pay per result with free misses, one row per input with a status. Use when the user asks for an email finder, phone lookup, people search, company employees or decision makers, or wants gaps in a CRM filled. Also finds job postings and companies hiring now. No live pages, posts or comments
 author: B2B Enrich Search (b2bsearch) — routes to Actors built by the author; no affiliate or referral parameters
 author_url: https://github.com/keyvwin
 metadata:
   category: data-extraction
-  keywords: "contact-enrichment, lead-enrichment, linkedin-email, linkedin-phone, reverse-email-lookup, email-to-linkedin, decision-makers, company-employees, people-search, b2b-leads, leads-finder, apollo-alternative, work-email, phone-finder, prospecting, apify"
+  keywords: "contact-enrichment, lead-enrichment, linkedin-email, linkedin-phone, reverse-email-lookup, email-to-linkedin, decision-makers, company-employees, people-search, b2b-leads, leads-finder, apollo-alternative, work-email, phone-finder, email-finder, crm-enrichment, hubspot, salesforce, pipedrive, attio, duplicate-contacts, prospecting, apify"
 ---
 
 # B2B contact enrichment and people search
@@ -23,6 +23,7 @@ Prompts this skill handles:
 - "Find the founders, C-level and VPs at these 40 company domains, with LinkedIn URLs."
 - "Find CTOs and VPs of Engineering at fintech companies with 50-500 employees in Germany. How many are there, and give me the first 100 with emails."
 - "Who is the person behind this email address, and where do they work now?"
+- "Here is our HubSpot export. Fill the missing titles and companies, and tell me which contacts are the same person twice."
 
 Out of scope (the boundary):
 
@@ -88,6 +89,7 @@ If the request is a description of an audience ("VPs of Sales at US SaaS compani
 | Names + company domain | LinkedIn profile | `b2bsearch/name-to-profile` | community | `names` |
 | Names + company domain | work email, ranked candidates with evidence | `b2bsearch/work-email-finder` | community | `lookups` |
 | A CSV of mixed keys | enriched rows | `b2bsearch/bulk-people-enrichment` | community | `csv` |
+| A CRM export or a connected CRM | gaps filled, duplicates found, job changes | see [references/crm-enrichment.md](references/crm-enrichment.md) | community | several |
 | A list of bare company domains | the company records | `b2bsearch/domain-to-company` | community | `domains` |
 
 Social handles, phone by name, retired ids and company search are in [references/actor-index.md](references/actor-index.md), with the price and the main output fields of every Actor
