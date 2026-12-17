@@ -75,6 +75,10 @@ The skills in this repository route to Actors built by the same author. No affil
 
 **Removal.** To have a person's data removed, open an issue on any [b2bsearch Actor](https://apify.com/b2bsearch) with only the profile link or the work email, or write to support@sputnik.io. The record is removed from every b2bsearch listing
 
+## Guides
+
+Step-by-step guides with prompts and inputs to copy: [B2B lead generation guide](https://blog.sputnik.io/b2b-lead-generation-guide). It links every guide by task: lead lists, work emails, CRM enrichment for HubSpot, Salesforce and Attio, n8n workflows, and Claude Code sessions
+
 ## Apify Actors used here
 
 - [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
